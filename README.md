@@ -38,7 +38,7 @@ The bundled data is the only input. No API credentials or network access are nee
 4. Select a model using only training cross-validation results, then report test accuracy, macro F1 and recall for the Hazardous class. The latter matters because a hazardous reading incorrectly classified as a lower category is not shown clearly by accuracy alone.
 5. Inspect the confusion matrix and XGBoost feature importance as a descriptive comparison.
 
-The original notebook and model grids have been retained, with AI-assisted corrections to reproducibility, test-set separation, metric computation and documentation in December 2026. Previous saved results had labelled Hazardous-class F1 as recall; they are superseded by the freshly computed results below. No historical results have been fabricated.
+The original notebook and model grids have been retained, with corrections to reproducibility, test-set separation, metric computation and documentation in December 2026. Previous saved results had labelled Hazardous-class F1 as recall; they are superseded by the freshly computed results below.
 
 ## Results
 
