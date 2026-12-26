@@ -55,4 +55,8 @@ Random forest was selected by the highest training CV macro F1, before viewing t
 
 ## Limitations
 
-The test rows come from the same source as the training rows. There is no external time or geographic validation, no confirmed labelling procedure, and possible dependence between samples cannot be ruled out. High scores may reflect patterns used to construct the labels. The notebook is an academic classification exercise and is not suitable for health advice or live air quality alerts.
+The test rows come from the same source as the training rows. There is no external time or geographic validation, no confirmed labelling procedure, and possible dependence between samples cannot be ruled out.
+
+The training data also contains 159 humidity values above 100 (maximum 128.1), all from the Poor or Hazardous classes. If these represent relative-humidity percentages, they are suspicious and may reflect patterns used to construct the labels. They were retained as supplied, rather than assuming a correction. High scores therefore do not establish performance on real measurements.
+
+The notebook is an academic classification exercise and is not suitable for health advice or live air quality alerts.
